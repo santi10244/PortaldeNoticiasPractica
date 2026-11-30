@@ -2,6 +2,7 @@ if(!sessionStorage.getItem("admin")){
     window.location.href = "login.html";
 }
 
+inicializarNoticias();
 mostrarNoticiasAdmin();
 
 document.getElementById("newsForm").addEventListener("submit", agregarNoticia);
@@ -13,10 +14,11 @@ function agregarNoticia(e){
     const titulo = document.getElementById("titulo").value;
     const descripcion = document.getElementById("descripcion").value;
     const imagen = document.getElementById("imagen").value;
+    const categoria = document.getElementById("categoria").value;
 
     const noticias = obtenerNoticias();
 
-    noticias.push({ titulo, descripcion, imagen });
+    noticias.push({ titulo, descripcion, imagen, categoria });
 
     guardarNoticias(noticias);
     mostrarNoticiasAdmin();
@@ -36,6 +38,7 @@ function mostrarNoticiasAdmin(){
         contenedor.innerHTML += `
         <div class="card">
             <img src="${noticia.imagen}">
+            <span class="etiqueta">${noticia.categoria}</span>
             <h3>${noticia.titulo}</h3>
             <p>${noticia.descripcion}</p>
             <button onclick="eliminarNoticia(${index})">Eliminar</button>
@@ -64,6 +67,7 @@ function editarNoticia(index){
     document.getElementById("titulo").value = noticia.titulo;
     document.getElementById("descripcion").value = noticia.descripcion;
     document.getElementById("imagen").value = noticia.imagen;
+    document.getElementById("categoria").value = noticia.categoria;
 
     eliminarNoticia(index);
 
