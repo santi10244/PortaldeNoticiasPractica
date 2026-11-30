@@ -147,59 +147,6 @@ header button:hover{
     background:#b91c1c;
 }
 
-/* FILTROS */
-
-#filtros{
-    width:90%;
-    margin:20px auto;
-}
-
-#botonesCategoria{
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px;
-}
-
-.filtro{
-    padding:8px 16px;
-    border:1px solid #2563eb;
-    border-radius:20px;
-    background:white;
-    color:#2563eb;
-    cursor:pointer;
-}
-
-.filtro.activo{
-    background:#2563eb;
-    color:white;
-}
-
-.etiqueta{
-    display:inline-block;
-    margin:15px 15px 0;
-    padding:4px 12px;
-    border-radius:20px;
-    background:#dbeafe;
-    color:#1e3a8a;
-    font-size:12px;
-    font-weight:bold;
-}
-
-.sin-resultados{
-    grid-column:1 / -1;
-    text-align:center;
-}
-
-/* SELECT DEL ADMIN */
-
-select{
-    width:100%;
-    padding:12px;
-    margin-bottom:15px;
-    border:1px solid #ccc;
-    border-radius:8px;
-}
-
 /* LOGIN */
 
 .login-container{
@@ -274,19 +221,8 @@ form button:hover{
     color:white;
 }
 
-.dark .filtro{
-    background:#1f1f1f;
-    color:#93c5fd;
-}
-
-.dark .filtro.activo{
-    background:#2563eb;
-    color:white;
-}
-
 .dark input,
-.dark textarea,
-.dark select{
+.dark textarea{
     background:#2a2a2a;
     color:white;
     border:1px solid #555;
