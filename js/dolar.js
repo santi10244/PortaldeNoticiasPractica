@@ -29,6 +29,9 @@ async function obtenerDolar() {
 
 document.addEventListener("click", function (e) {
 
+    // Si el clic no fue en un botón del conversor, no hace nada
+    if (e.target.id !== "usdToArsBtn" && e.target.id !== "arsToUsdBtn") return;
+
     const input = document.getElementById("montoInput");
     const resultado = document.getElementById("resultadoConversion");
 
